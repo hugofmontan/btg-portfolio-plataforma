@@ -1,0 +1,4 @@
+- 2025-10-06: Em reunião de suitability, afirmou que não pretende resgatar nos próximos 12 meses e reforçou que quer entender cada alocação da carteira.
+- 2026-03-18: Pediu para concentrar boa parte da carteira em BTG ALPHA, reduzindo exposição a CDI e títulos de inflação.
+- 2026-11-05: Informou necessidade de liquidez de R$ 1,5 milhão em até 6 meses para aporte na startup.
+- Ao longo do relacionamento, manteve a preferência por participar das decisões e rejeitar carteiras prontas padronizadas.

@@ -1,0 +1,6 @@
+- 2025-11-20: Na reunião de suitability, reforçou que quer retorno acima da inflação sem sustos, com pouco tempo para acompanhar o mercado e preferência por produtos que entende.
+- 2026-05-14: Pediu para concentrar a renda fixa em títulos atrelados à inflação e reduzir a exposição a fundos de ações.
+- 2026-08-25: Decidiu ampliar a clínica com reforma e compra de equipamentos, usando recursos da carteira no BTG.
+- 2026-08-25: A necessidade de liquidez passou a estar vinculada à reforma e aos equipamentos da clínica.
+- Ao longo do relacionamento, manteve a preferência por soluções simples e de fácil compreensão, compatíveis com pouco acompanhamento do mercado.
+- O foco de alocação ficou mais concentrado em proteção contra inflação e menor oscilação, com redução de renda variável.

@@ -1,0 +1,88 @@
+{
+  "como explico ao cliente o alerta \"concentracao num so ativo\"": {
+    "resposta": "Eu explicaria como um alerta de governança de risco, não como crítica ao fundo: pela regra do grupo, qualquer ativo que não seja CDI acima de 40,0% acende sinal, e o BTG ALPHA está com 44,2% da carteira.\nPara o Rafael, vale conectar com a decisão de 18/03/2026: ele pediu concentrar após rentabilidade recente e foi alertado sobre diversificação.\nMensagem-chave: a carteira fica muito dependente do comportamento de uma única estratégia de ações; se ela oscilar, o efeito aparece direto no resultado total.\nNa janela histórica de 30/01/2015 a 10/11/2026, com CDI da janela de 9,67% a.a., a carteira teve retorno histórico de 12,96% a.a., volatilidade histórica de 13,93% a.a. e Sharpe 0,24.\nEu levaria a conversa para “quanto de convicção ele quer manter no BTG ALPHA” versus “quanto de diversificação ele quer preservar”, sem tratar a carteira-modelo como resposta pronta.\nSugestão para discussão com o cliente; não é recomendação (Res. CVM 20/2021).",
+    "simulacoes": [],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "e se reduzirmos btg alpha para 20%, levando a diferenca para o cdi": {
+    "resposta": "Faz sentido como teste: reduzir BTG ALPHA para 20,0% e levar para CDI baixa bastante o risco histórico e melhora um pouco o Sharpe, com menor retorno histórico.\nNa janela 30/01/2015 a 10/11/2026, com CDI da janela em 9,67% a.a.: carteira nova teria retorno histórico de 11,98% a.a., volatilidade de 8,89% a.a. e Sharpe 0,26.\nDiferença contra a carteira atual: retorno -0,98 p.p., volatilidade -5,03 p.p. e Sharpe +0,02.\nA carteira atual está em 12,96% a.a., 13,93% a.a. de volatilidade e Sharpe 0,24.\nO perfil BTG mais próximo por volatilidade continua P5; essa comparação olha só volatilidade, não retorno, classes, objetivos ou liquidez.\nNa nova alocação, classes ficariam: pós-fixado 34,25%, inflação 27,0% e renda variável 38,75%.\nA fronteira indicaria, com os mesmos ativos e piso por ativo da regra do grupo, ganho de retorno de 1,48 p.p. no mesmo risco ou redução de volatilidade de 1,87 p.p. no mesmo retorno.\nSugestão para discussão com o cliente; não é recomendação (Res. CVM 20/2021).",
+    "simulacoes": [
+      {
+        "pesos": {
+          "CDI": 0.3425,
+          "IMA-B5": 0.05,
+          "IMA-B": 0.12,
+          "IMA-B5+": 0.1,
+          "IBOV": 0.1125,
+          "S&P BRL": 0.075,
+          "BTG ALPHA": 0.2
+        },
+        "carteira_base": {
+          "retorno": 0.11975860917299366,
+          "volatilidade": 0.08892053854575417,
+          "sharpe": 0.25893731728350855,
+          "pesos": {
+            "CDI": 0.3425,
+            "IMA-B5": 0.05,
+            "IMA-B": 0.12,
+            "IMA-B5+": 0.1,
+            "IBOV": 0.1125,
+            "S&P BRL": 0.075,
+            "BTG ALPHA": 0.2
+          }
+        },
+        "perfil_proximo": {
+          "id": "P5",
+          "nome": "Perfil 5",
+          "vol_esperada": 0.07,
+          "target_cdi_mais": 0.035
+        },
+        "classes_da_carteira": {
+          "pos_fixado": 0.3425,
+          "inflacao": 0.27,
+          "pre_fixado": 0.0,
+          "moedas": 0.0,
+          "retorno_absoluto": 0.0,
+          "renda_variavel": 0.3875
+        },
+        "comparacao_fronteira": {
+          "retorno_fronteira_mesmo_risco": 0.13453539049840063,
+          "ganho_retorno_mesmo_risco": 0.014776781325406968,
+          "vol_fronteira_mesmo_retorno": 0.07017063118470585,
+          "reducao_vol_mesmo_retorno": 0.018749907361048326
+        },
+        "diferenca": {
+          "retorno": -0.009833253371493711,
+          "volatilidade": -0.050339849839830156,
+          "sharpe": 0.02299011467368553
+        }
+      }
+    ],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "anote que o cliente quer revisar a carteira em 3 meses": {
+    "resposta": "Nota proposta: “Revisão da carteira em 3 meses”.\nTexto: “Cliente quer revisar a carteira em 3 meses.”\nA nota aguarda sua confirmação no botão Salvar.",
+    "simulacoes": [],
+    "nota_proposta": {
+      "titulo": "Revisão da carteira em 3 meses",
+      "texto": "Cliente quer revisar a carteira em 3 meses."
+    },
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "resuma este cliente em 3 frases para eu abrir a reuniao": {
+    "resposta": "Rafael Moreira, 32 anos, sócio-fundador de startup em São Paulo, tem R$ 4.000.000 investidos no BTG de um patrimônio total de R$ 6.500.000, com objetivo de crescimento de longo prazo, diversificação fora de tecnologia/Brasil e participação ativa nas decisões.\nPela regra de suitability do grupo, ele é P5, mas hoje a carteira tem 63,0% em renda variável e 44,2% em BTG ALPHA, com retorno histórico de 12,96% a.a., volatilidade de 13,93% a.a. e Sharpe 0,24 na janela de 30/01/2015 a 10/11/2026, usando CDI de 9,67% a.a. como taxa livre de risco.\nO ponto prático para abrir a conversa é liquidez: ele precisa de R$ 1.500.000 em até 6 meses para aporte na startup, enquanto o CDI atual é 10,0% da carteira, equivalente a R$ 400.000.",
+    "simulacoes": [],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "rafael-moreira",
+  "nome": "Rafael Moreira",
+  "idade": 32,
+  "profissao": "Sócio-fundador de startup de tecnologia",
+  "cidade": "São Paulo (SP)",
+  "familia": "Solteiro",
+  "patrimonio_total": 6500000,
+  "patrimonio_investido_btg": 4000000,
+  "horizonte_anos": 15,
+  "liquidez": {
+    "necessidade": "aporte na startup",
+    "prazo_meses": 6,
+    "valor": 1500000
+  },
+  "objetivos": [
+    "Maximizar o crescimento do patrimônio no longo prazo",
+    "Diversificar além de ações de tecnologia e do mercado brasileiro",
+    "Manter parte do capital líquida para aportes na própria empresa"
+  ],
+  "restricoes": [
+    "Quer participar das decisões e entender o porquê de cada alocação",
+    "Desconfia de carteiras prontas, iguais para todos os clientes"
+  ],
+  "suitability": {
+    "regra": "Suitability em dois eixos, regra do grupo sobre o material Portfolio Solutions do BTG (o questionário do BTG não foi recebido): perfil = menor entre capacidade e tolerância",
+    "capacidade": {
+      "itens": [
+        {
+          "id": "horizonte",
+          "nome": "horizonte",
+          "pergunta": "Por quanto tempo o cliente pretende manter a maior parte destes investimentos?",
+          "opcao": "15 anos ou mais",
+          "pontos": 5
+        },
+        {
+          "id": "liquidez",
+          "nome": "liquidez",
+          "pergunta": "Quanto do que está investido o cliente pode precisar resgatar, e em quanto tempo?",
+          "opcao": "De 25% a 50% em até 12 meses",
+          "pontos": 2
+        },
+        {
+          "id": "fatia",
+          "nome": "fatia do patrimônio",
+          "pergunta": "Que fatia do patrimônio total do cliente está investida aqui?",
+          "opcao": "De 50% a 75%",
+          "pontos": 2
+        },
+        {
+          "id": "dependencia_renda",
+          "nome": "dependência de renda",
+          "pergunta": "Quanto o cliente depende da renda destes investimentos para viver?",
+          "opcao": "Nenhuma: não depende da renda dos investimentos",
+          "pontos": 5
+        },
+        {
+          "id": "idade",
+          "nome": "idade",
+          "pergunta": "Idade e estágio de vida do cliente",
+          "opcao": "Menos de 40 anos",
+          "pontos": 5
+        }
+      ],
+      "nivel": "P4"
+    },
+    "tolerancia": {
+      "itens": [
+        {
+          "id": "queda_10",
+          "nome": "reação a uma queda de dez por cento",
+          "pergunta": "Se a carteira caísse 10% em poucos meses, o que o cliente faria?",
+          "opcao": "Aproveitaria para aplicar mais",
+          "pontos": 5
+        },
+        {
+          "id": "queda_20",
+          "nome": "reação a uma queda de vinte por cento",
+          "pergunta": "E se caísse 20%?",
+          "opcao": "Manteria e esperaria a recuperação",
+          "pontos": 4
+        },
+        {
+          "id": "experiencia",
+          "nome": "experiência com renda variável",
+          "pergunta": "Qual é a experiência do cliente com renda variável (ações e fundos de ações)?",
+          "opcao": "Investe há anos em ações e fundos",
+          "pontos": 4
+        },
+        {
+          "id": "pares",
+          "nome": "pares de carteiras",
+          "pergunta": "Entre pares de carteiras-modelo do BTG (alvo de retorno × perda histórica), até qual perfil o cliente aceita o mais arrojado?",
+          "opcao": "Aceita o P5 em vez do P4",
+          "pontos": 5
+        }
+      ],
+      "nivel": "P5",
+      "nivel_pares": "P5",
+      "teto_reacoes": "P5"
+    },
+    "perfil": "P4",
+    "eixo_limitante": "capacidade",
+    "inconsistencias": [
+      {
+        "id": "perfil_declarado",
+        "texto": "Perfil declarado P5 difere do calculado P4."
+      },
+      {
+        "id": "liquidez_curta",
+        "texto": "Precisa de liquidez em até 6 meses e a tolerância é P5."
+      }
+    ],
+    "confirmado_em": "2025-10-06",
+    "confirmado_por": "gerador"
+  },
+  "perfil_declarado": "P5",
+  "carteira": {
+    "CDI": 0.07,
+    "IMA-B5": 0.05,
+    "IMA-B5+": 0.1,
+    "IHFA": 0.1,
+    "IBOV": 0.1125,
+    "S&P BRL": 0.075,
+    "BTG ALPHA": 0.4425,
+    "IDA IPCA": 0.05
+  },
+  "banker": "Juliana Prado",
+  "cliente_desde": "2023-04-03",
+  "problema_plantado": "BTG ALPHA acima de 40% e CDI insuficiente para o aporte de R$ 1,5 mi na startup em 6 meses."
+}

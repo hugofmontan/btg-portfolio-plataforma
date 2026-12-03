@@ -1,0 +1,247 @@
+/* DEMO clientes: tela 1.1 Carteira de clientes, versão "A · Lista" (03/12/2026). Fundo branco, padrão terminal. */
+
+/* busca e filtros no meio da barra da tela */
+.cl-busca {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  min-width: 0;
+}
+
+.cl-busca input {
+  width: 240px;
+  max-width: 100%;
+  height: 28px;
+  padding: 0 9px;
+  border: 1px solid var(--neutro-300);
+  border-radius: 3px;
+  background: var(--superficie);
+  color: var(--texto);
+  font: inherit;
+  font-size: 12px;
+}
+
+.cl-busca input:focus-visible {
+  outline: 2px solid var(--btg-500);
+  outline-offset: 1px;
+}
+
+/* tabela: rola na horizontal dentro do painel; position prende os textos "sr-only" à rolagem */
+.cl-rolagem {
+  position: relative;
+  overflow-x: auto;
+}
+
+.cl-tabela {
+  min-width: 1120px;
+}
+
+.cl-tabela th {
+  height: 32px;
+}
+
+.cl-tabela td {
+  height: 56px;
+}
+
+.cl-tabela th.cl-esq,
+.cl-tabela td.cl-esq {
+  text-align: start;
+}
+
+.cl-ordenar {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+}
+
+.cl-ordenar:hover {
+  color: var(--texto);
+}
+
+/* linha do CDI: a régua dos retornos */
+.cl-tabela tr.cl-ref td {
+  height: 30px;
+  background: var(--fundo);
+  color: var(--texto-suave);
+}
+
+.cl-tabela tr.cl-ref td:first-child {
+  font-weight: 500;
+}
+
+.cl-linha {
+  cursor: pointer;
+}
+
+.cl-linha:hover td {
+  background: var(--btg-50);
+}
+
+.cl-linha:focus-visible {
+  outline: 2px solid var(--btg-500);
+  outline-offset: -2px;
+}
+
+.cl-tabela tr.cl-sel td {
+  background: var(--selecionado-fundo);
+}
+
+.cl-tabela tr.cl-sel td:first-child {
+  box-shadow: inset 3px 0 0 var(--btg-600);
+}
+
+.cl-quem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cl-quem b {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cl-quem small {
+  color: var(--texto-suave);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.cl-ini {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--btg-50);
+  color: var(--btg-600);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.cl-perfil {
+  font-family: var(--mono);
+  font-weight: 600;
+}
+
+.cl-fora {
+  color: var(--alerta);
+}
+
+/* retorno da janela e, embaixo, a diferença para o CDI */
+.cl-ret {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 16px;
+}
+
+.cl-ret-c {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cl-ret-d {
+  font-size: 10.5px;
+}
+
+.cl-pos {
+  color: var(--sucesso);
+}
+
+.cl-neg {
+  color: var(--alerta);
+}
+
+/* gráfico de 12 meses da linha */
+.cl-spark {
+  display: block;
+  margin-inline-start: auto;
+}
+
+.cl-spark-area {
+  fill: var(--btg-600);
+  opacity: 0.1;
+}
+
+.cl-spark-cart {
+  fill: none;
+  stroke: var(--btg-600);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.cl-spark-cdi {
+  fill: none;
+  stroke: var(--texto-suave);
+  stroke-width: 1.3;
+  stroke-dasharray: 4 3;
+}
+
+.cl-spark-fim {
+  fill: var(--btg-600);
+  stroke: var(--superficie);
+  stroke-width: 1.5;
+}
+
+/* alertas: os títulos inteiros, em etiquetas */
+.cl-alertas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  max-width: 300px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cl-alertas li {
+  padding: 1px 6px;
+  border-radius: 2px;
+  font-family: var(--fonte);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 17px;
+  white-space: nowrap;
+}
+
+/* "Abrir ficha" aparece na linha sob o mouse, em foco ou em sessão */
+.cl-abrir {
+  font-family: var(--fonte);
+  opacity: 0;
+}
+
+.cl-linha:hover .cl-abrir,
+.cl-linha:focus-within .cl-abrir,
+.cl-linha:focus .cl-abrir,
+.cl-sel .cl-abrir,
+.cl-abrir:focus-visible {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .cl-abrir {
+    opacity: 1;
+  }
+}
+
+.cl-vazio {
+  height: 48px;
+  color: var(--texto-suave);
+  font-family: var(--fonte);
+}
+
+@media (max-width: 1100px) {
+  .cl-busca input {
+    width: 100%;
+  }
+}

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "risk-return-module"
+version = "1.0.0"
+description = "Módulo de Análise de Risco e Retorno Individual — Inteli × BTG Pactual (Grupo 4)"
+requires-python = ">=3.11"
+# market_data_pipeline (Coletor da Sprint 1) é instalado pelo requirements.txt a partir
+# do próprio repositório, em modo editável: o snapshot de preços é lido de lá.
+dependencies = [
+  "pandas>=2.2.0",
+  "numpy>=1.26.0",
+  "matplotlib>=3.8.0",
+  "seaborn>=0.13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+  "openpyxl>=3.1.5",
+  "nbformat>=5.10.0",
+  "nbconvert>=7.16.0",
+  "ipykernel>=6.29.0",
+  "notebook>=7.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["risk_return*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

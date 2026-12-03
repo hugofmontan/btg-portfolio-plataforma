@@ -1,0 +1,88 @@
+{
+  "como explico ao cliente o alerta \"longe da fronteira eficiente\"": {
+    "resposta": "Eu explicaria como um sinal de eficiência, não como problema de suitability: com os mesmos ativos, a carteira atual não está no ponto mais eficiente da fronteira calculada pela regra do grupo.\nNa janela histórica de 30/01/2015 a 10/11/2026, com CDI da janela em 9,67% a.a., a carteira teve 10,13% a.a. de retorno, 2,94% de volatilidade e Sharpe 0,16.\nNo mesmo nível de risco, a fronteira eficiente indicaria 11,18% a.a. de retorno histórico: ganho de 1,05 p.p.\nOlhando pelo outro lado, para o mesmo retorno histórico, a fronteira indicaria 1,58% de volatilidade, contra 2,94% da carteira: redução de 1,36 p.p.\nImportante: essa fronteira usa os mesmos ativos e o piso por ativo da regra do grupo; não é previsão de retorno nem garantia de resultado futuro.\nA mensagem para Marina pode ser: “sua carteira está adequada ao perfil P2, mas há espaço técnico para revisar pesos buscando mais eficiência sem mudar o universo de ativos.”\nSugestão para discussão com o cliente; não é recomendação (Res. CVM 20/2021).",
+    "simulacoes": [],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "e se usarmos os pesos de maximo sharpe da fronteira": {
+    "resposta": "Usando o máximo Sharpe da fronteira, a carteira fica bem mais agressiva e passa a ter volatilidade mais próxima de P5; isso compara só volatilidade, não objetivos, retorno, classes ou liquidez.\nNa janela histórica de 30/01/2015 a 10/11/2026, com CDI da janela de 9,67% a.a., a carteira simulada teria retorno histórico de 15,98% a.a., volatilidade de 10,46% a.a. e Sharpe 0,60.\nDiferença vs carteira atual: retorno +5,85 p.p., volatilidade +7,53 p.p. e Sharpe +0,45.\nPesos: CDI 10,00%, IMA-B5 20,06%, IMA-B 10,00%, IMA-B5+ 2,50%, IBOV 1,00%, S&P BRL 55,44%, BTG ALPHA 1,00%.\nClasses: pós-fixado 10,00%, inflação 32,56% e renda variável 57,44%.\nA carteira atual tem retorno histórico de 10,13% a.a., volatilidade de 2,94% a.a. e Sharpe 0,16.\nPara a conversa, o ponto de atenção é que o ganho histórico vem com aumento grande de risco e concentração em S&P BRL, além de não conversar com a necessidade de liquidez em 10 meses.\nSugestão para discussão com o cliente; não é recomendação (Res. CVM 20/2021).",
+    "simulacoes": [
+      {
+        "pesos": {
+          "CDI": 0.1,
+          "IMA-B5": 0.20064429455613358,
+          "IMA-B": 0.10000000000000014,
+          "IMA-B5+": 0.025,
+          "IBOV": 0.01,
+          "S&P BRL": 0.5543557054438664,
+          "BTG ALPHA": 0.01
+        },
+        "carteira_base": {
+          "retorno": 0.15981230793096815,
+          "volatilidade": 0.10464546987224455,
+          "sharpe": 0.6027833267644146,
+          "pesos": {
+            "CDI": 0.1,
+            "IMA-B5": 0.20064429455613358,
+            "IMA-B": 0.10000000000000014,
+            "IMA-B5+": 0.025,
+            "IBOV": 0.01,
+            "S&P BRL": 0.5543557054438664,
+            "BTG ALPHA": 0.01
+          }
+        },
+        "perfil_proximo": {
+          "id": "P5",
+          "nome": "Perfil 5",
+          "vol_esperada": 0.07,
+          "target_cdi_mais": 0.035
+        },
+        "classes_da_carteira": {
+          "pos_fixado": 0.1,
+          "inflacao": 0.32564429455613375,
+          "pre_fixado": 0.0,
+          "moedas": 0.0,
+          "retorno_absoluto": 0.0,
+          "renda_variavel": 0.5743557054438664
+        },
+        "comparacao_fronteira": {
+          "retorno_fronteira_mesmo_risco": 0.1598121743256176,
+          "ganho_retorno_mesmo_risco": -1.336053505607282e-07,
+          "vol_fronteira_mesmo_retorno": 0.10464569131823831,
+          "reducao_vol_mesmo_retorno": -2.214459937643909e-07
+        },
+        "diferenca": {
+          "retorno": 0.058500622023232224,
+          "volatilidade": 0.07527797365464575,
+          "sharpe": 0.44689933845078744
+        }
+      }
+    ],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "anote que o cliente quer revisar a carteira em 3 meses": {
+    "resposta": "Nota proposta: “Revisão de carteira em 3 meses”.\nTexto: “Cliente quer revisar a carteira em 3 meses.”\nEla ainda não foi salva; aguarda sua confirmação no botão Salvar.",
+    "simulacoes": [],
+    "nota_proposta": {
+      "titulo": "Revisão de carteira em 3 meses",
+      "texto": "Cliente quer revisar a carteira em 3 meses."
+    },
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "resuma este cliente em 3 frases para eu abrir a reuniao": {
+    "resposta": "Marina Teles, 47 anos, médica cardiologista em Recife, cliente desde 07/05/2018, tem patrimônio total de R$ 12.000.000 e R$ 10.000.000 investidos no BTG, com perfil P2 pela regra de suitability do grupo.\nOs objetivos centrais são ganhar acima da inflação sem grandes oscilações, custear a faculdade dos filhos e complementar a aposentadoria; há também necessidade de liquidez de R$ 1.200.000 em até 10 meses para reforma e equipamentos da clínica.\nA carteira atual é bem concentrada em CDI e inflação, com retorno histórico de 10,13% a.a., volatilidade histórica de 2,94% a.a. e Sharpe 0,16 na janela de 30/01/2015 a 10/11/2026, com CDI da janela de 9,67% a.a.; o principal alerta é que a fronteira eficiente indicaria 11,18% a.a. no mesmo risco, ganho de 1,05 p.p. no histórico.",
+    "simulacoes": [],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  }
+}

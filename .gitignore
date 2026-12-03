@@ -1,0 +1,15 @@
+backend/.venv/
+backend/.scratch/
+**/__pycache__/
+**/.pytest_cache/
+**/*.egg-info/
+frontend/node_modules/
+frontend/dist/
+backend/.scratch*
+
+# segredos, base do parceiro e rascunhos locais (repositório público)
+backend/.env
+backend/data/*.xlsx
+backend/demo_clientes/.sdd/
+backend/demo_clientes/logs/
+.superpowers/

@@ -1,0 +1,6 @@
+- 2025-09-15: Reafirmou perfil P1 por tolerância e prioridade em preservar capital, com decisão pessoal apoiada por relatório impresso.
+- 2025-09-15: Manteve preferência por linguagem simples, reuniões presenciais e material impresso.
+- 2026-04-08: Pediu para sair de CDI e aplicar parte dos recursos em fundo de índice da bolsa brasileira.
+- 2026-04-08: Solicitou que qualquer mudança na carteira siga com confirmação prévia do banker.
+- 2026-10-02: Iniciou com a esposa o planejamento sucessório, avaliando doação em vida e criação de holding.
+- 2026-10-02: Reforçou a necessidade de organizar a herança com segurança.

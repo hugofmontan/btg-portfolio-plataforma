@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="MonogramaBTG" clip-path="url(#clip0_0_25)">
+<path id="Vector" d="M5.57143 0.928572H20.4286C22.9928 0.928572 25.0714 3.00725 25.0714 5.57143V20.4286C25.0714 22.9928 22.9928 25.0714 20.4286 25.0714H5.57143C3.00725 25.0714 0.928572 22.9928 0.928572 20.4286V5.57143C0.928572 3.00725 3.00725 0.928572 5.57143 0.928572Z" stroke-width="1.67143" stroke="white"/>
+<path id="Vector_2" d="M6.5 17.6429V8.35714H11.3286C13 8.35714 14.1143 9.19286 14.1143 10.5857C14.1143 11.5143 13.5571 12.2571 12.6286 12.5357C13.7429 12.8143 14.4857 13.65 14.4857 14.7643C14.4857 16.4357 13.2786 17.6429 11.3286 17.6429H6.5Z" stroke-width="1.48571" stroke="white"/>
+<path id="Vector_3" d="M16.7143 8.35714H20.4286M18.5714 8.35714V17.6429" stroke-width="1.67143" stroke-linecap="round" stroke="#6BAAFF"/>
+</g>
+<defs>
+<clipPath id="clip0_0_25">
+<rect width="26" height="26" fill="white"/>
+</clipPath>
+</defs>
+</svg>

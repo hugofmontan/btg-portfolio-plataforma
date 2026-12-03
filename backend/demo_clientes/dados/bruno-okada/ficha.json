@@ -1,0 +1,122 @@
+{
+  "id": "bruno-okada",
+  "nome": "Bruno Okada",
+  "idade": 41,
+  "profissao": "Engenheiro, diretor de operações de uma indústria",
+  "cidade": "Campinas (SP)",
+  "familia": "Casado, uma filha pequena",
+  "patrimonio_total": 9000000,
+  "patrimonio_investido_btg": 6000000,
+  "horizonte_anos": 10,
+  "liquidez": {
+    "necessidade": "reforma da casa",
+    "prazo_meses": 18,
+    "valor": 800000
+  },
+  "objetivos": [
+    "Equilibrar segurança e crescimento",
+    "Aposentar-se mais cedo",
+    "Garantir a educação da filha"
+  ],
+  "restricoes": [
+    "Quer entender a conta por trás de cada sugestão"
+  ],
+  "suitability": {
+    "regra": "Suitability em dois eixos, regra do grupo sobre o material Portfolio Solutions do BTG (o questionário do BTG não foi recebido): perfil = menor entre capacidade e tolerância",
+    "capacidade": {
+      "itens": [
+        {
+          "id": "horizonte",
+          "nome": "horizonte",
+          "pergunta": "Por quanto tempo o cliente pretende manter a maior parte destes investimentos?",
+          "opcao": "De 10 a 14 anos",
+          "pontos": 4
+        },
+        {
+          "id": "liquidez",
+          "nome": "liquidez",
+          "pergunta": "Quanto do que está investido o cliente pode precisar resgatar, e em quanto tempo?",
+          "opcao": "Até 10% em até 12 meses, ou de 10% a 50% entre 1 e 3 anos",
+          "pontos": 4
+        },
+        {
+          "id": "fatia",
+          "nome": "fatia do patrimônio",
+          "pergunta": "Que fatia do patrimônio total do cliente está investida aqui?",
+          "opcao": "De 50% a 75%",
+          "pontos": 2
+        },
+        {
+          "id": "dependencia_renda",
+          "nome": "dependência de renda",
+          "pergunta": "Quanto o cliente depende da renda destes investimentos para viver?",
+          "opcao": "Nenhuma: não depende da renda dos investimentos",
+          "pontos": 5
+        },
+        {
+          "id": "idade",
+          "nome": "idade",
+          "pergunta": "Idade e estágio de vida do cliente",
+          "opcao": "De 40 a 49 anos",
+          "pontos": 4
+        }
+      ],
+      "nivel": "P4"
+    },
+    "tolerancia": {
+      "itens": [
+        {
+          "id": "queda_10",
+          "nome": "reação a uma queda de dez por cento",
+          "pergunta": "Se a carteira caísse 10% em poucos meses, o que o cliente faria?",
+          "opcao": "Manteria e esperaria a recuperação",
+          "pontos": 4
+        },
+        {
+          "id": "queda_20",
+          "nome": "reação a uma queda de vinte por cento",
+          "pergunta": "E se caísse 20%?",
+          "opcao": "Reduziria a posição para limitar a perda",
+          "pontos": 2
+        },
+        {
+          "id": "experiencia",
+          "nome": "experiência com renda variável",
+          "pergunta": "Qual é a experiência do cliente com renda variável (ações e fundos de ações)?",
+          "opcao": "Investe há alguns anos, por fundos",
+          "pontos": 3
+        },
+        {
+          "id": "pares",
+          "nome": "pares de carteiras",
+          "pergunta": "Entre pares de carteiras-modelo do BTG (alvo de retorno × perda histórica), até qual perfil o cliente aceita o mais arrojado?",
+          "opcao": "Aceita o P3 em vez do P2",
+          "pontos": 3
+        }
+      ],
+      "nivel": "P3",
+      "nivel_pares": "P3",
+      "teto_reacoes": "P3"
+    },
+    "perfil": "P3",
+    "eixo_limitante": "tolerancia",
+    "inconsistencias": [],
+    "confirmado_em": "2026-02-09",
+    "confirmado_por": "gerador"
+  },
+  "perfil_declarado": "P3",
+  "carteira": {
+    "CDI": 0.08,
+    "IMA-B5": 0.05,
+    "IMA-B5+": 0.42,
+    "IHFA": 0.2,
+    "IBOV": 0.05,
+    "S&P BRL": 0.05,
+    "BTG ALPHA": 0.05,
+    "IDA IPCA": 0.05,
+    "IDA DI": 0.05
+  },
+  "banker": "Juliana Prado",
+  "cliente_desde": "2020-02-10",
+  "problema_plantado": "Concentração em duration longa: IMA-B5+ acima de 40% da carteira."
+}

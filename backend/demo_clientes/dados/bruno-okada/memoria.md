@@ -1,0 +1,6 @@
+- 2026-02-09: Na revisão de suitability, pediu para ver a conta por trás de cada sugestão.
+- 2026-06-30: Solicitou migrar parte relevante da posição em CDI para Tesouro IPCA+ longo, para travar a taxa até a aposentadoria.
+- 2026-09-14: Informou promoção no trabalho e uso do bônus para a reforma da casa, com apoio da carteira no BTG.
+- Passou a priorizar uma posição mais longa em títulos de inflação como parte da estratégia de aposentadoria.
+- A reforma da casa ganhou peso no planejamento de liquidez após o bônus e a promoção.
+- Mantém preferência por explicações objetivas e detalhadas antes de aceitar mudanças na carteira.

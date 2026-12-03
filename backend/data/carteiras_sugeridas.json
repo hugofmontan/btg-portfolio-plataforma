@@ -1,0 +1,100 @@
+{
+  "gerado_em": "2026-12-03",
+  "janela": {
+    "inicio": "2015-01-30",
+    "fim": "2026-11-18"
+  },
+  "rf": 0.096798,
+  "metodo": "Por perfil, entre subconjuntos de 3 a 5 séries (sem IRF-M e BRL), a carteira de maior Sharpe com volatilidade igual à esperada do perfil, piso de 10% por série e teto de 40% fora o CDI, cujos pesos arredondados a 0,5 p.p. deixam ao menos 90% da nuvem do motor (±5 p.p., piso 10%, n = 1.000, semente 42) no regime de volatilidade do perfil.",
+  "parametros_nuvem": {
+    "amplitude": 0.05,
+    "peso_minimo": 0.1,
+    "n": 1000,
+    "semente": 42
+  },
+  "carteiras": [
+    {
+      "perfil": "P1",
+      "pesos": {
+        "IDA DI": 0.4,
+        "IMA-B5": 0.31,
+        "CDI": 0.29
+      },
+      "retorno": 0.103474,
+      "volatilidade": 0.009984,
+      "sharpe": 0.6686,
+      "fracao_no_regime": 1.0,
+      "vol_min_nuvem": 0.00653,
+      "vol_max_nuvem": 0.013361,
+      "candidatas": 8,
+      "testadas_no_motor": 1
+    },
+    {
+      "perfil": "P2",
+      "pesos": {
+        "IDA DI": 0.4,
+        "IMA-B5": 0.39,
+        "IDA IPCA": 0.21
+      },
+      "retorno": 0.107372,
+      "volatilidade": 0.025029,
+      "sharpe": 0.4225,
+      "fracao_no_regime": 1.0,
+      "vol_min_nuvem": 0.018401,
+      "vol_max_nuvem": 0.031804,
+      "candidatas": 80,
+      "testadas_no_motor": 27
+    },
+    {
+      "perfil": "P3",
+      "pesos": {
+        "IDA DI": 0.4,
+        "IDA IPCA": 0.3,
+        "IHFA": 0.165,
+        "S&P BRL": 0.135
+      },
+      "retorno": 0.11954,
+      "volatilidade": 0.039748,
+      "sharpe": 0.5722,
+      "fracao_no_regime": 0.908,
+      "vol_min_nuvem": 0.03132,
+      "vol_max_nuvem": 0.057743,
+      "candidatas": 232,
+      "testadas_no_motor": 33
+    },
+    {
+      "perfil": "P4",
+      "pesos": {
+        "IMA-B5": 0.4,
+        "S&P BRL": 0.2,
+        "IDA IPCA": 0.175,
+        "IHFA": 0.125,
+        "IMA-B": 0.1
+      },
+      "retorno": 0.125078,
+      "volatilidade": 0.055103,
+      "sharpe": 0.5132,
+      "fracao_no_regime": 0.911,
+      "vol_min_nuvem": 0.044652,
+      "vol_max_nuvem": 0.073048,
+      "candidatas": 343,
+      "testadas_no_motor": 88
+    },
+    {
+      "perfil": "P5",
+      "pesos": {
+        "IMA-B5": 0.4,
+        "S&P BRL": 0.33,
+        "IDA IPCA": 0.27
+      },
+      "retorno": 0.139094,
+      "volatilidade": 0.070055,
+      "sharpe": 0.6038,
+      "fracao_no_regime": 0.914,
+      "vol_min_nuvem": 0.051718,
+      "vol_max_nuvem": 0.087737,
+      "candidatas": 417,
+      "testadas_no_motor": 38
+    }
+  ]
+}

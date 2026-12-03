@@ -1,0 +1,535 @@
+/* selos dos alertas */
+.cli-selo-alta {
+  background: var(--alerta-fundo);
+  color: var(--alerta);
+}
+
+.cli-selo-aviso {
+  background: var(--aviso-fundo);
+  color: var(--aviso-texto);
+}
+
+.cli-selos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.cli-avatar {
+  display: block;
+  flex: none;
+}
+
+.cli-avatar-iniciais-fundo {
+  fill: var(--selecionado-fundo);
+  stroke: var(--btg-200);
+  stroke-width: 2;
+}
+
+.cli-avatar-iniciais {
+  fill: var(--btg-700);
+  font-family: var(--fonte);
+  font-size: 38px;
+  font-weight: 700;
+}
+
+/* escala P1–P5: contorno = declarado; preenchida = perfil da carteira */
+.cli-escala {
+  display: flex;
+  gap: 6px;
+}
+
+.cli-escala span {
+  flex: 1;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--neutro-100);
+  border-radius: 6px;
+  background: var(--superficie);
+  color: var(--texto-suave);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.cli-escala .cli-escala-carteira {
+  background: var(--btg-700);
+  color: var(--superficie);
+}
+
+.cli-chip {
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ---------------------------------------------------------------- assistente */
+
+/* dentro da gaveta lateral: sugestões no topo, conversa rolando no meio, entrada fixa embaixo */
+.cli-assistente {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.gav-faixa {
+  padding: 10px 18px 0;
+}
+
+.gav-faixa .estado {
+  min-height: 0;
+}
+
+.gav-sugestoes {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--neutro-100);
+}
+
+.chip-sugestao {
+  max-width: 100%;
+  padding: 7px 12px;
+  border: 1px solid var(--ia-borda);
+  border-radius: 999px;
+  background: var(--selecionado-fundo);
+  color: var(--texto-marca);
+  font-size: 12px;
+  line-height: 17px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.chip-sugestao:hover:not(:disabled) {
+  background: var(--btg-900);
+  border-color: var(--btg-900);
+  color: var(--texto-sobre-escuro);
+}
+
+.chip-sugestao:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cli-mensagens {
+  list-style: none;
+  margin: 0;
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.cli-msg {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cli-balao {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border-radius: var(--raio);
+  font-size: 12px;
+  line-height: 17px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cli-balao-autor {
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 14px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: normal;
+}
+
+.cli-msg-banker .cli-balao {
+  background: var(--btg-900);
+  color: var(--texto-sobre-escuro);
+}
+
+.cli-msg-banker .cli-balao-autor {
+  color: var(--btg-200);
+}
+
+.cli-msg-assistente .cli-balao {
+  background: var(--ia-fundo);
+  border: 1px solid var(--ia-borda);
+}
+
+.cli-pensando {
+  color: var(--texto-suave);
+  font-style: italic;
+}
+
+.cli-pensando .cli-balao-autor {
+  color: var(--texto);
+  font-style: normal;
+}
+
+/* simulação: atual → simulada */
+.cli-simulacao {
+  border: 1px solid var(--neutro-100);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12.5px;
+}
+
+.cli-simulacao table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.cli-simulacao caption {
+  text-align: left;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.cli-simulacao th,
+.cli-simulacao td {
+  padding: 2px 6px 2px 0;
+  text-align: right;
+}
+
+.cli-simulacao th:first-child {
+  text-align: left;
+  font-weight: 400;
+}
+
+.cli-simulacao thead th {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--texto-suave);
+  border-bottom: 1px solid var(--neutro-100);
+}
+
+.cli-simulacao p {
+  margin: 6px 0 0;
+}
+
+/* nota proposta */
+.cli-nota {
+  border: 1px solid var(--btg-200);
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: var(--selecionado-fundo);
+  font-size: 12.5px;
+}
+
+.cli-nota h4 {
+  margin: 0 0 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--neutro-700);
+}
+
+.cli-nota p {
+  margin: 2px 0 0;
+  white-space: pre-wrap;
+}
+
+.cli-nota-botoes {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.cli-nota-botoes .btn-primario {
+  width: auto;
+  height: 26px;
+}
+
+/* caixa de texto no rodapé da gaveta */
+.gav-entrada {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 18px 14px;
+  background: var(--fundo);
+  border-top: 1px solid var(--neutro-100);
+}
+
+.cli-compositor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 8px 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--neutro-300);
+  border-radius: 8px;
+  background: var(--superficie);
+}
+
+.cli-compositor:focus-within {
+  border-color: var(--btg-500);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--btg-500) 15%, transparent);
+}
+
+.cli-compositor textarea {
+  min-height: 40px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font: inherit;
+  font-size: 12px;
+  line-height: 17px;
+  color: inherit;
+  resize: none;
+}
+
+.cli-compositor textarea:focus {
+  outline: none;
+}
+
+.cli-compositor textarea::placeholder {
+  color: var(--texto-suave);
+}
+
+.cli-enviar {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: var(--raio-sm);
+  background: var(--btg-900);
+  cursor: pointer;
+}
+
+.cli-enviar:hover:not(:disabled) {
+  background: var(--btg-700);
+}
+
+.cli-enviar:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.cli-compositor-nota {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 11px;
+  line-height: 16px;
+  color: var(--texto-suave);
+}
+
+/* --------------------------------------------- suitability em dois eixos (DESIGN §4.1, 26/11) */
+
+.cli-selo-baixa {
+  background: var(--neutro-100);
+  color: var(--neutro-700);
+}
+
+/* ao lado do resumo (o chat saiu da página e foi para a gaveta lateral) */
+.cli-suit {
+  grid-column: auto;
+}
+
+.cli-suit-eixos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 12px 24px;
+  margin: 0;
+}
+
+.cli-suit-eixos > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cli-suit-eixos dt {
+  font-size: 12px;
+  color: var(--texto-suave);
+}
+
+.cli-suit-eixos dd {
+  margin: 0;
+}
+
+.cli-suit-resultado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 14px 0 0;
+}
+
+.cli-suit-resultado strong {
+  font-size: 16px;
+}
+
+.cli-suit-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 14px;
+}
+
+.cli-suit-acoes label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.cli-suit-itens {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 10px 20px;
+}
+
+.cli-suit-itens li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 10px;
+  border: 1px solid var(--neutro-100);
+  border-radius: 8px;
+  background: var(--fundo);
+}
+
+.cli-suit-itens label {
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.cli-suit-itens select {
+  width: 100%;
+  min-height: 34px;
+  padding: 0 8px;
+  border: 1px solid var(--neutro-300);
+  border-radius: 6px;
+  background: var(--superficie);
+  color: var(--texto);
+  font: inherit;
+  font-size: 13px;
+}
+
+.cli-suit-itens select:focus {
+  border-color: var(--btg-500);
+  outline: none;
+}
+
+.cli-suit-evidencia {
+  margin: 0;
+  font-size: 12px;
+  color: var(--texto-suave);
+}
+
+.cli-suit-pares {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ------------------------------------------------------- performance da carteira (03/12/2026) */
+
+.perfcli {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.perfcli-topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.perfcli-topo .card-titulo {
+  margin: 0;
+}
+
+.perfcli-grafico {
+  width: 100%;
+  height: 320px;
+}
+
+.perfcli-queda {
+  width: 100%;
+  height: 130px;
+}
+
+.perfcli-subtitulo {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--texto-secundario);
+}
+
+.perfcli-metricas td:first-child {
+  white-space: nowrap;
+}
+
+.perfcli-amostra {
+  display: inline-block;
+  width: 14px;
+  height: 0;
+  margin-right: 8px;
+  vertical-align: middle;
+  border-top: 2.5px solid var(--btg-900);
+}
+
+.perfcli-amostra[data-linha="perfil"] {
+  border-top: 2px solid var(--btg-300);
+}
+
+.perfcli-amostra[data-linha="cdi"] {
+  border-top: 1.5px dashed var(--neutro-700);
+}
+
+.perfcli-tabelas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+  gap: 16px 24px;
+  align-items: start;
+}
+
+.perfcli-legenda-tabela {
+  text-align: left;
+  margin: 0 0 8px;
+}
+
+/* a tabela padrão alinha a 2ª coluna à esquerda (performance dos ativos); aqui ela é número */
+.perfcli-anos th:nth-child(2),
+.perfcli-anos td:nth-child(2),
+.perfcli-contribuicao th:nth-child(2),
+.perfcli-contribuicao td:nth-child(2),
+.perfcli-metricas th:nth-child(2),
+.perfcli-metricas td:nth-child(2) {
+  text-align: right;
+}
+
+.perfcli-contribuicao .parcial {
+  display: inline-block;
+  min-width: 34px;
+  text-align: right;
+}

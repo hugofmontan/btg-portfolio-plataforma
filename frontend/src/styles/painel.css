@@ -1,0 +1,716 @@
+/* Painéis da plataforma em tela de terminal (ficha do cliente e área Carteira, 03/12/2026):
+   fundo branco, painéis em grade separados por linha fina, cabeçalho com código curto, tabelas densas
+   e números em mono. Usa só os tokens de tokens.css. */
+
+.fx-m {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.fx-mudo {
+  color: var(--texto-suave);
+}
+
+.fx-neg {
+  color: var(--alerta);
+}
+
+.fx-forte {
+  font-weight: 600;
+}
+
+/* ------------------------------------------------ barra do cliente */
+.fx-barra {
+  display: flex;
+  align-items: stretch;
+  min-width: 0;
+  border-bottom: 1px solid var(--neutro-300);
+  background: var(--superficie);
+}
+
+/* título da tela na barra (BarraTela) */
+.fx-tela {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 16px;
+  min-width: 0;
+}
+
+.fx-tela h1 {
+  margin: 0;
+  font-size: 15px;
+  line-height: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.fx-tela p {
+  margin: 0;
+  font-size: 11px;
+  color: var(--texto-suave);
+  white-space: nowrap;
+}
+
+.fx-meio {
+  display: flex;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 0 12px;
+  min-width: 0;
+}
+
+.fx-ini {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 3px;
+  display: grid;
+  place-items: center;
+  background: var(--btg-900);
+  color: var(--texto-sobre-escuro);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.fx-acoes {
+  display: flex;
+  align-items: center;
+  margin-inline-start: auto;
+  padding: 0 12px;
+}
+
+.fx-cadeia {
+  display: flex;
+  align-items: stretch;
+  margin: 0 0 0 auto;
+}
+
+.fx-elo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 108px;
+  padding: 4px 14px;
+  border-inline-start: 1px solid var(--neutro-100);
+}
+
+.fx-elo dt {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+  white-space: nowrap;
+}
+
+.fx-elo dd {
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.fx-p {
+  font-family: var(--mono);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.fx-s {
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+/* botões e links compactos */
+.fx-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 12px;
+  border: 1px solid var(--btg-600);
+  border-radius: 3px;
+  background: var(--superficie);
+  color: var(--texto-marca);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.fx-btn:hover:not(:disabled) {
+  filter: brightness(1.12);
+}
+
+.fx-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.fx-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--texto-marca);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.fx-painel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  background: var(--superficie);
+}
+
+.fx-cabeca {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 26px;
+  padding-inline: 8px;
+  background: var(--fundo);
+  border-bottom: 1px solid var(--neutro-100);
+}
+
+.fx-cod {
+  padding: 1px 5px;
+  border-radius: 2px;
+  background: var(--btg-900);
+  color: var(--texto-sobre-escuro);
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.fx-cabeca h2 {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--btg-900);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fx-ctl {
+  display: flex;
+  gap: 2px;
+  margin-inline-start: auto;
+}
+
+.fx-ctl > div {
+  display: flex;
+  gap: 2px;
+}
+
+.fx-ctl button {
+  height: 19px;
+  padding: 0 7px;
+  border: 1px solid var(--neutro-300);
+  border-radius: 2px;
+  background: var(--superficie);
+  color: var(--texto-secundario);
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fx-ctl button[aria-pressed="true"] {
+  background: var(--btg-900);
+  border-color: var(--btg-900);
+  color: var(--texto-sobre-escuro);
+}
+
+.fx-corpo {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.fx-grafico {
+  flex: 1;
+  min-height: 110px;
+}
+
+.fx-lado {
+  display: flex;
+  min-height: 0;
+}
+
+.fx-cresce {
+  flex: 1;
+}
+
+.fx-lado > div {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.fx-lado > div + div {
+  border-inline-start: 1px solid var(--neutro-100);
+}
+
+.fx-sub {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px 2px;
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+}
+
+.fx-sub .fx-m {
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.fx-legenda-linhas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  padding: 4px 8px 0;
+  font-size: 10.5px;
+  color: var(--texto-secundario);
+}
+
+.fx-legenda-linhas span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.fx-legenda-linhas i,
+.fx-amostra {
+  display: inline-block;
+  width: 12px;
+  border-top: 2px solid var(--btg-900);
+}
+
+[data-linha="sugerida"] {
+  border-top-color: var(--sucesso) !important;
+}
+
+[data-linha="perfil"] {
+  border-top-color: var(--btg-300) !important;
+}
+
+[data-linha="ibov"] {
+  border-top-color: var(--aviso) !important;
+}
+
+[data-linha="cdi"] {
+  border-top: 1.5px dashed var(--texto-suave) !important;
+}
+
+.fx-amostra {
+  margin-inline-end: 6px;
+  vertical-align: middle;
+}
+
+/* tabelas densas */
+.fx-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11.5px;
+}
+
+.fx-tabela th,
+.fx-tabela td {
+  height: 20px;
+  padding: 0 7px;
+  border-bottom: 1px solid var(--neutro-100);
+  text-align: end;
+  white-space: nowrap;
+}
+
+.fx-tabela th {
+  position: sticky;
+  top: 0;
+  background: var(--superficie);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+}
+
+.fx-tabela th:first-child,
+.fx-tabela td:first-child {
+  text-align: start;
+}
+
+.fx-tabela td {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.fx-tabela td:first-child {
+  font-family: var(--fonte);
+  font-weight: 500;
+}
+
+.fx-tabela tr.fx-eu td {
+  background: var(--selecionado-fundo);
+  font-weight: 600;
+}
+
+.fx-tabela td.fx-fora {
+  color: var(--alerta-texto);
+  font-weight: 600;
+}
+
+.fx-sug {
+  color: var(--sucesso-texto);
+}
+
+.fx-tabela .fx-barrinha {
+  display: inline-block;
+  height: 6px;
+  margin-inline-start: 5px;
+  border-radius: 1px;
+  background: var(--btg-600);
+  vertical-align: middle;
+}
+
+.fx-est {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-inline-start: 5px;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+.fx-nota {
+  margin: 0;
+  padding: 5px 8px;
+  font-size: 10.5px;
+  line-height: 15px;
+  color: var(--texto-suave);
+}
+
+.fx-elo-ok .fx-s {
+  color: var(--sucesso-texto);
+}
+
+.fx-elo-atencao {
+  background: var(--aviso-fundo);
+}
+
+.fx-elo-atencao .fx-p,
+.fx-elo-atencao .fx-s {
+  color: var(--aviso-texto);
+}
+
+.fx-elo-ruim {
+  background: var(--alerta-fundo);
+}
+
+.fx-elo-ruim .fx-p,
+.fx-elo-ruim .fx-s {
+  color: var(--alerta-texto);
+}
+
+.fx-btn-pri {
+  background: var(--btg-900);
+  border-color: var(--btg-900);
+  color: var(--texto-sobre-escuro);
+}
+
+.fx-sub-ctl {
+  padding-top: 7px;
+}
+
+.fx-sub-ctl .fx-ctl {
+  margin-inline-start: 0;
+}
+
+.fx-est-v {
+  background: var(--sucesso);
+}
+
+.fx-est-a {
+  background: var(--aviso);
+}
+
+.fx-est-r {
+  background: var(--alerta);
+}
+
+/* abaixo de 1.100 px os painéis empilham e a página rola; tabelas largas rolam dentro do painel */
+@media (max-width: 1100px) {
+  .fx-barra {
+    flex-wrap: wrap;
+  }
+  .fx-cadeia {
+    flex-wrap: wrap;
+  }
+  .fx-corpo {
+    overflow-x: auto;
+    overflow-y: visible;
+  }
+  .fx-grafico {
+    flex: none;
+    height: 260px;
+  }
+  .fx-lado {
+    flex-direction: column;
+  }
+  .fx-lado > div + div {
+    border-inline-start: 0;
+    border-top: 1px solid var(--neutro-100);
+  }
+}
+
+/* tabela densa ordenável (tela Mercado): cabeçalhos são botões, linhas destacam a série nos gráficos */
+.fx-tabela-ordenavel th button {
+  all: unset;
+  cursor: pointer;
+}
+
+.fx-tabela-ordenavel th[aria-sort="ascending"],
+.fx-tabela-ordenavel th[aria-sort="descending"] {
+  color: var(--btg-900);
+}
+
+.fx-tabela-ordenavel .seta {
+  font-size: 9px;
+}
+
+.fx-clicavel {
+  cursor: pointer;
+}
+
+.fx-clicavel:hover td {
+  background: var(--fundo);
+}
+
+/* tela cheia da área Carteira: barra da tela + grade de painéis */
+.fx-tela-cheia {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.mk-grade {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 1px;
+  min-height: 0;
+  background: var(--neutro-300);
+}
+
+.mk-coluna {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.fx-cabeca .fx-ctl + .fx-ctl {
+  margin-inline-start: 8px;
+}
+
+@media (max-width: 1100px) {
+  .fx-tela-cheia {
+    display: block;
+  }
+  .mk-grade {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+}
+
+/* tela 2.2 Monte Carlo: carteira | nuvem | carteira selecionada */
+.mc-terminal {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr) 330px;
+  gap: 1px;
+  min-height: 0;
+  background: var(--neutro-300);
+  font-size: 12px;
+}
+
+.mc-nuvem {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 6px 8px;
+}
+
+/* componentes que já existiam entram nos painéis sem a moldura de cartão, e o título fica no cabeçalho */
+.mc-terminal .fx-corpo > .card {
+  padding: 6px 8px 8px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.mc-terminal .carteira-cabecalho .card-titulo,
+.mc-terminal .sel-cabecalho .card-titulo,
+.mc-terminal .fx-corpo > .card > .card-titulo {
+  display: none;
+}
+
+.mc-terminal .carteira-cabecalho {
+  justify-content: flex-end;
+}
+
+.mc-terminal .sel-cabecalho {
+  justify-content: flex-end;
+  margin-bottom: 6px;
+}
+
+.mc-terminal .grafico-nuvem {
+  flex: 1;
+  height: auto;
+  min-height: 260px;
+}
+
+.mc-terminal .grafico-rodape {
+  margin: 0;
+  padding: 6px 8px;
+  font-size: 11px;
+  line-height: 15px;
+}
+
+.mc-terminal .regime-resumo {
+  padding: 5px 8px;
+}
+
+.mc-terminal .mc-grafico,
+.mc-terminal .mc-nuvem > .estado {
+  min-height: 0;
+  flex: 1;
+}
+
+@media (max-width: 1100px) {
+  .mc-terminal {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+  .mc-terminal .grafico-nuvem {
+    flex: none;
+    height: 420px;
+  }
+}
+
+/* nuvem: o contêiner do "carregando" estica e o gráfico ocupa a altura que sobra */
+.mc-nuvem > .carregando-sobre {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* controles da nuvem numa linha só, no tamanho dos controles dos painéis */
+.mc-terminal .regime-controles {
+  align-items: center;
+  gap: 6px 14px;
+}
+
+.mc-terminal .regime-grupo {
+  gap: 6px 8px;
+}
+
+.mc-terminal .regime-grupo .rotulo-maiusculo {
+  flex-basis: auto;
+}
+
+.mc-terminal .segmentado button {
+  height: 24px;
+  min-width: 34px;
+  padding: 0 8px;
+  font-size: 11.5px;
+}
+
+.mc-terminal .interruptor {
+  font-size: 11.5px;
+}
+
+/* painel de pesos denso: cabe inteiro com o botão de gerar à vista */
+.mc-terminal .sugeridas {
+  margin: 2px 0 6px;
+  gap: 4px;
+}
+
+.mc-terminal .sugeridas .ajuda {
+  font-size: 10.5px;
+  line-height: 14px;
+}
+
+.mc-terminal .carteira-tabela {
+  margin-bottom: 6px;
+}
+
+.mc-terminal .carteira-tabela thead {
+  display: none;
+}
+
+.mc-terminal .carteira-tabela .carteira-grupo th {
+  padding: 5px 0 1px;
+}
+
+.mc-terminal .carteira-tabela tbody th,
+.mc-terminal .carteira-tabela tbody td {
+  padding: 1px 0;
+}
+
+.mc-terminal .carteira-tabela tbody label {
+  font-size: 12px;
+}
+
+.mc-terminal .carteira-tabela .entrada-sufixo input[type="number"] {
+  width: 76px;
+  height: 22px;
+  font-size: 11.5px;
+}
+
+.mc-terminal .carteira-tabela .entrada-sufixo span {
+  font-size: 10.5px;
+}
+
+.mc-terminal .carteira-tabela .soma-ok .carteira-soma,
+.mc-terminal .carteira-tabela .soma-erro .carteira-soma {
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.mc-terminal .btn-primario {
+  height: 32px;
+}
+
+.mc-terminal .avancado {
+  margin-top: 6px;
+  padding: 6px 8px;
+}
+
+.mc-terminal .carteira-tabela .entrada-sufixo {
+  width: 76px;
+  margin-inline-start: auto;
+}

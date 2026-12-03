@@ -1,0 +1,23 @@
+[
+  {
+    "id": "2025-09-15-reuniao-de-suitability",
+    "tipo": "reuniao",
+    "data": "2025-09-15",
+    "titulo": "Reunião de suitability",
+    "resumo": "Carlos reafirmou perfil P1 por tolerância, quer preservar o capital e decide pessoalmente com relatório impresso."
+  },
+  {
+    "id": "2026-04-08-ligacao",
+    "tipo": "decisao",
+    "data": "2026-04-08",
+    "titulo": "Ligação: pedido para investir em bolsa",
+    "resumo": "Carlos pediu para sair de CDI e aplicar parte em fundo de índice da bolsa brasileira."
+  },
+  {
+    "id": "2026-10-02-evento-de-vida",
+    "tipo": "evento",
+    "data": "2026-10-02",
+    "titulo": "Evento de vida: planejamento da sucessão",
+    "resumo": "Carlos e a esposa decidiram planejar a sucessão, avaliando doação em vida e criação de holding."
+  }
+]

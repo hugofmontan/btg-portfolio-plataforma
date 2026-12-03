@@ -1,0 +1,3 @@
+- 2025-12-03: Na reunião de suitability, pediu para ver sempre o pior cenário junto com o retorno esperado.
+- 2026-07-22: Solicitou comprar dólar com recursos do CDI para proteger despesas da viagem da família aos EUA.
+- 2026-10-27: Confirmou a temporada da família nos EUA e a necessidade de liquidez em dólar em até 18 meses.

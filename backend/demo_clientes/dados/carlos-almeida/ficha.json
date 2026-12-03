@@ -1,0 +1,120 @@
+{
+  "id": "carlos-almeida",
+  "nome": "Carlos Almeida",
+  "idade": 64,
+  "profissao": "Empresário aposentado (vendeu a empresa familiar)",
+  "cidade": "Porto Alegre (RS)",
+  "familia": "Casado, três filhos adultos e dois netos",
+  "patrimonio_total": 25000000,
+  "patrimonio_investido_btg": 20000000,
+  "horizonte_anos": 5,
+  "liquidez": {
+    "necessidade": "reserva para impostos e custos da sucessão",
+    "prazo_meses": 60,
+    "valor": 3000000
+  },
+  "objetivos": [
+    "Preservar o capital e o poder de compra",
+    "Ter renda recorrente e previsível",
+    "Planejar a sucessão e a herança com segurança"
+  ],
+  "restricoes": [
+    "Confirmação do banker antes de qualquer mudança na carteira",
+    "Prefere linguagem simples, reuniões presenciais e relatórios impressos"
+  ],
+  "suitability": {
+    "regra": "Suitability em dois eixos, regra do grupo sobre o material Portfolio Solutions do BTG (o questionário do BTG não foi recebido): perfil = menor entre capacidade e tolerância",
+    "capacidade": {
+      "itens": [
+        {
+          "id": "horizonte",
+          "nome": "horizonte",
+          "pergunta": "Por quanto tempo o cliente pretende manter a maior parte destes investimentos?",
+          "opcao": "De 5 a 9 anos",
+          "pontos": 3
+        },
+        {
+          "id": "liquidez",
+          "nome": "liquidez",
+          "pergunta": "Quanto do que está investido o cliente pode precisar resgatar, e em quanto tempo?",
+          "opcao": "Nada em até 12 meses e pouco (até 10%) depois, ou nada nos próximos 3 anos",
+          "pontos": 5
+        },
+        {
+          "id": "fatia",
+          "nome": "fatia do patrimônio",
+          "pergunta": "Que fatia do patrimônio total do cliente está investida aqui?",
+          "opcao": "Mais de 75%",
+          "pontos": 1
+        },
+        {
+          "id": "dependencia_renda",
+          "nome": "dependência de renda",
+          "pergunta": "Quanto o cliente depende da renda destes investimentos para viver?",
+          "opcao": "Total: vive da renda dos investimentos",
+          "pontos": 1
+        },
+        {
+          "id": "idade",
+          "nome": "idade",
+          "pergunta": "Idade e estágio de vida do cliente",
+          "opcao": "De 60 a 69 anos",
+          "pontos": 2
+        }
+      ],
+      "nivel": "P2"
+    },
+    "tolerancia": {
+      "itens": [
+        {
+          "id": "queda_10",
+          "nome": "reação a uma queda de dez por cento",
+          "pergunta": "Se a carteira caísse 10% em poucos meses, o que o cliente faria?",
+          "opcao": "Resgataria tudo",
+          "pontos": 1
+        },
+        {
+          "id": "queda_20",
+          "nome": "reação a uma queda de vinte por cento",
+          "pergunta": "E se caísse 20%?",
+          "opcao": "Resgataria tudo",
+          "pontos": 1
+        },
+        {
+          "id": "experiencia",
+          "nome": "experiência com renda variável",
+          "pergunta": "Qual é a experiência do cliente com renda variável (ações e fundos de ações)?",
+          "opcao": "Nenhuma",
+          "pontos": 1
+        },
+        {
+          "id": "pares",
+          "nome": "pares de carteiras",
+          "pergunta": "Entre pares de carteiras-modelo do BTG (alvo de retorno × perda histórica), até qual perfil o cliente aceita o mais arrojado?",
+          "opcao": "Fica no P1 (não aceita o P2 em vez do P1)",
+          "pontos": 1
+        }
+      ],
+      "nivel": "P1",
+      "nivel_pares": "P1",
+      "teto_reacoes": "P1"
+    },
+    "perfil": "P1",
+    "eixo_limitante": "tolerancia",
+    "inconsistencias": [],
+    "confirmado_em": "2025-09-15",
+    "confirmado_por": "gerador"
+  },
+  "perfil_declarado": "P1",
+  "carteira": {
+    "CDI": 0.1,
+    "IMA-B5": 0.1,
+    "IHFA": 0.1,
+    "IBOV": 0.2,
+    "IDA IPCA": 0.15,
+    "IDA DI": 0.35
+  },
+  "banker": "Ricardo Lacerda",
+  "cliente_desde": "2021-08-16",
+  "problema_plantado": "Risco acima do perfil: 20% em IBOV numa carteira P1 leva a volatilidade para a faixa de outro perfil."
+}

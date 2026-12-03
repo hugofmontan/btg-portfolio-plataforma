@@ -1,0 +1,88 @@
+{
+  "como explico ao cliente o alerta \"exposicao a dolar\"": {
+    "resposta": "Eu explicaria como um alerta de enquadramento, não necessariamente como erro: ela tem dólar por um objetivo específico, mas essa classe não faz parte da alocação estratégica dos perfis BTG.\n- Carteira atual: BRL (dólar) em 12,0% da carteira.\n- Perfil P4 BTG: Moedas em 0%.\n- Regra do grupo: qualquer peso em BRL aciona alerta, porque Moedas é 0% em todos os perfis BTG.\n- Contexto da cliente: despesas em dólar da temporada nos EUA, com necessidade de R$ 1.500.000 em 18 meses.\nEu diria: “Patrícia, o alerta aparece porque a posição em dólar está fora da carteira-modelo BTG, mas ela conversa com seu objetivo de despesa futura em dólar; então vale tratarmos isso como uma exposição intencional e monitorada.”",
+    "simulacoes": [],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "e se zerarmos o dolar (brl), levando o peso para o cdi": {
+    "resposta": "Zerar BRL e levar para CDI deixa a carteira sem Moedas e alinhada ao P4 mapeado na base em classes, mas aumenta a volatilidade histórica.\nNa janela 30/01/2015 a 10/11/2026, com CDI da janela de 9,67% a.a.:\n- Carteira simulada: retorno histórico 11,19% a.a.; volatilidade histórica 6,07% a.a.; Sharpe 0,25.\n- Diferença vs atual: retorno +0,25 p.p.; volatilidade +0,87 p.p.; Sharpe +0,01.\n- Perfil mais próximo por volatilidade: P4, comparando só volatilidade; vol esperada P4 5,50% a.a.\n- Classes simuladas: pós-fixado 45,00%; inflação 32,50%; moedas 0,00%; renda variável 22,50%.\nA fronteira, no mesmo risco da simulada, teria retorno histórico 11,65% a.a.; no mesmo retorno, volatilidade histórica 5,57% a.a.\nSugestão para discussão com o cliente; não é recomendação (Res. CVM 20/2021).",
+    "simulacoes": [
+      {
+        "pesos": {
+          "CDI": 0.45,
+          "IMA-B5": 0.05,
+          "IMA-B": 0.2,
+          "IMA-B5+": 0.075,
+          "IBOV": 0.0875,
+          "S&P BRL": 0.05,
+          "BTG ALPHA": 0.0875
+        },
+        "carteira_base": {
+          "retorno": 0.1119057770424294,
+          "volatilidade": 0.060656291349789226,
+          "sharpe": 0.2501309136159519,
+          "pesos": {
+            "CDI": 0.45,
+            "IMA-B5": 0.05,
+            "IMA-B": 0.2,
+            "IMA-B5+": 0.075,
+            "IBOV": 0.0875,
+            "S&P BRL": 0.05,
+            "BTG ALPHA": 0.0875
+          }
+        },
+        "perfil_proximo": {
+          "id": "P4",
+          "nome": "Perfil 4",
+          "vol_esperada": 0.055,
+          "target_cdi_mais": 0.03
+        },
+        "classes_da_carteira": {
+          "pos_fixado": 0.45,
+          "inflacao": 0.325,
+          "pre_fixado": 0.0,
+          "moedas": 0.0,
+          "retorno_absoluto": 0.0,
+          "renda_variavel": 0.225
+        },
+        "comparacao_fronteira": {
+          "retorno_fronteira_mesmo_risco": 0.11648175347197376,
+          "ganho_retorno_mesmo_risco": 0.004575976429544354,
+          "vol_fronteira_mesmo_retorno": 0.055655071862753334,
+          "reducao_vol_mesmo_retorno": 0.005001219487035892
+        },
+        "diferenca": {
+          "retorno": 0.0024534531436257168,
+          "volatilidade": 0.008746405892257302,
+          "sharpe": 0.00511861362431304
+        }
+      }
+    ],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "anote que o cliente quer revisar a carteira em 3 meses": {
+    "resposta": "Nota proposta: “Revisão da carteira em 3 meses”.\nTexto: “Cliente quer revisar a carteira em 3 meses.”\nA nota aguarda sua confirmação no botão Salvar.",
+    "simulacoes": [],
+    "nota_proposta": {
+      "titulo": "Revisão da carteira em 3 meses",
+      "texto": "Cliente quer revisar a carteira em 3 meses."
+    },
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "resuma este cliente em 3 frases para eu abrir a reuniao": {
+    "resposta": "Patrícia Lemos, 52 anos, diretora financeira em Belo Horizonte, cliente desde 19/09/2016, tem R$ 30.000.000 de patrimônio total e R$ 18.000.000 investidos no BTG, com horizonte de 15 anos e perfil P4 pela regra de suitability do grupo.\nOs objetivos são crescimento patrimonial aceitando oscilações, temporada da família nos EUA em 2028 e reduzir carga de trabalho; há necessidade de liquidez de R$ 1.500.000 em 18 meses para despesas em dólar.\nA carteira atual tem retorno histórico de 10,95% a.a., volatilidade histórica de 5,19% a.a. e Sharpe histórico de 0,25 na janela de 30/01/2015 a 10/11/2026, com CDI da janela de 9,67% a.a.; os principais pontos para abrir a conversa são BRL em 12,0% e pós-fixado -12,0 p.p. contra o P4 mapeado na base.",
+    "simulacoes": [],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  }
+}

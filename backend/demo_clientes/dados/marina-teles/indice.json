@@ -1,0 +1,23 @@
+[
+  {
+    "id": "2025-11-20-reuniao-de-suitability",
+    "tipo": "reuniao",
+    "data": "2025-11-20",
+    "titulo": "Reunião de suitability",
+    "resumo": "Marina quer ganhar acima da inflação sem sustos, com pouco tempo para acompanhar o mercado e produtos que entende."
+  },
+  {
+    "id": "2026-05-14-ligacao",
+    "tipo": "decisao",
+    "data": "2026-05-14",
+    "titulo": "Ligação: preferência por títulos de inflação",
+    "resumo": "Marina pediu focar a renda fixa em títulos atrelados à inflação e reduzir fundos de ações."
+  },
+  {
+    "id": "2026-08-25-evento-de-vida",
+    "tipo": "evento",
+    "data": "2026-08-25",
+    "titulo": "Evento de vida: ampliação da clínica",
+    "resumo": "Marina e sócios decidiram ampliar a clínica, com reforma e equipamentos, usando recursos da carteira no BTG."
+  }
+]

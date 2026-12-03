@@ -1,0 +1,82 @@
+{
+  "como explico ao cliente o alerta \"risco fora do perfil\"": {
+    "resposta": "Eu explicaria como um desalinhamento de risco: pela regra de suitability do grupo, Carlos está em P1, mas a oscilação histórica da carteira está muito mais parecida com um P4.\nImportante separar: essa comparação com P4 olha só volatilidade, não considera retorno, objetivos, liquidez nem a história do cliente.\nNa janela histórica de 30/01/2015 a 10/11/2026, com CDI da janela de 9,67% a.a., a carteira teve retorno de 10,74% a.a., volatilidade de 5,59% a.a. e Sharpe de 0,19.\nO P1 do BTG tem volatilidade esperada de 1,00% a.a.; o P4 tem 5,50% a.a., por isso o alerta diz que o risco realizado ficou mais perto de P4.\nPara o cliente, eu traduziria assim: “sua carteira tem uma parte em renda variável que aumenta a oscilação, e isso pode não combinar com sua prioridade de preservar capital e evitar perdas relevantes”.",
+    "simulacoes": [],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "e se reduzirmos a renda variavel a metade": {
+    "resposta": "Reduzir a renda variável à metade e levar o restante para CDI deixaria a carteira com risco histórico bem menor, mas também com retorno histórico menor; o Sharpe ficaria praticamente igual.\nNa janela de 30/01/2015 a 10/11/2026, com CDI da janela em 9,67% a.a.: retorno histórico iria para 10,31% a.a. vs. 10,74% a.a. atual; volatilidade para 3,33% vs. 5,59%; Sharpe 0,19 vs. 0,19.\nDiferença da simulação vs. carteira atual: retorno -0,43 p.p.; volatilidade -2,26 p.p.; Sharpe +0,00.\nA carteira ficaria mais próxima do P3 pela volatilidade esperada, não do P1; essa comparação olha só volatilidade, não retorno, classes, objetivos nem liquidez.\nAlocação simulada: CDI 65,0%, IMA-B5 10,0%, IMA-B 15,0%, IBOV 10,0%; classes: pós-fixado 65,0%, inflação 25,0%, renda variável 10,0%.\nNa fronteira, no mesmo risco, o ganho histórico estimado seria 0,09 p.p.; no mesmo retorno, a redução de volatilidade seria 0,21 p.p.\nSugestão para discussão com o cliente; não é recomendação (Res. CVM 20/2021).",
+    "simulacoes": [
+      {
+        "pesos": {
+          "CDI": 0.65,
+          "IMA-B5": 0.1,
+          "IMA-B": 0.15,
+          "IBOV": 0.1
+        },
+        "carteira_base": {
+          "retorno": 0.10311817567149709,
+          "volatilidade": 0.033291076206862426,
+          "sharpe": 0.19177548245285553,
+          "pesos": {
+            "CDI": 0.65,
+            "IMA-B5": 0.1,
+            "IMA-B": 0.15,
+            "IBOV": 0.1
+          }
+        },
+        "perfil_proximo": {
+          "id": "P3",
+          "nome": "Perfil 3",
+          "vol_esperada": 0.04,
+          "target_cdi_mais": 0.02
+        },
+        "classes_da_carteira": {
+          "pos_fixado": 0.65,
+          "inflacao": 0.25,
+          "pre_fixado": 0.0,
+          "moedas": 0.0,
+          "retorno_absoluto": 0.0,
+          "renda_variavel": 0.1
+        },
+        "comparacao_fronteira": {
+          "retorno_fronteira_mesmo_risco": 0.10400848059349481,
+          "ganho_retorno_mesmo_risco": 0.0008903049219977227,
+          "vol_fronteira_mesmo_retorno": 0.031232081298987285,
+          "reducao_vol_mesmo_retorno": 0.002058994907875141
+        },
+        "diferenca": {
+          "retorno": -0.004276901831161112,
+          "volatilidade": -0.02257730762364446,
+          "sharpe": 0.0009463712250964984
+        }
+      }
+    ],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "anote que o cliente quer revisar a carteira em 3 meses": {
+    "resposta": "Nota proposta: “Revisão da carteira em 3 meses”.\nTexto: “Cliente quer revisar a carteira em 3 meses.”\nA nota aguarda a sua confirmação no botão Salvar.",
+    "simulacoes": [],
+    "nota_proposta": {
+      "titulo": "Revisão da carteira em 3 meses",
+      "texto": "Cliente quer revisar a carteira em 3 meses."
+    },
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "resuma este cliente em 3 frases para eu abrir a reuniao": {
+    "resposta": "Carlos Almeida, 64 anos, empresário aposentado de Porto Alegre, cliente desde 16/08/2021, tem R$ 25.000.000 de patrimônio total e R$ 20.000.000 investidos no BTG, com objetivos de preservar capital, ter renda recorrente e avançar na sucessão.\nPela regra de suitability do grupo, ele está em P1, mas a carteira atual tem volatilidade histórica de 5,59% a.a. na janela de 30/01/2015 a 10/11/2026, mais próxima do P4 pela volatilidade, com retorno histórico de 10,74% a.a. e Sharpe 0,19.\nOs pontos de atenção para abrir a conversa são a exposição de 20,0% em IBOV, o desvio contra o P1 mapeado na base em pós-fixado de -20,0 p.p. e renda variável de +20,0 p.p., além da reserva de R$ 3.000.000 para impostos e custos da sucessão em até 60 meses.",
+    "simulacoes": [],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  }
+}

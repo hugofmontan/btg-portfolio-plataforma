@@ -1,0 +1,23 @@
+[
+  {
+    "id": "2026-02-09-reuniao-de-suitability",
+    "tipo": "reuniao",
+    "data": "2026-02-09",
+    "titulo": "Reunião de suitability",
+    "resumo": "Bruno pediu ver a conta por trás de cada sugestão na revisão de suitability."
+  },
+  {
+    "id": "2026-06-30-ligacao",
+    "tipo": "decisao",
+    "data": "2026-06-30",
+    "titulo": "Ligação: alongar os títulos de inflação",
+    "resumo": "Bruno pediu migrar parte relevante da posição em CDI para Tesouro IPCA+ longo para travar a taxa até a aposentadoria."
+  },
+  {
+    "id": "2026-09-14-evento-de-vida",
+    "tipo": "evento",
+    "data": "2026-09-14",
+    "titulo": "Evento de vida: promoção e reforma da casa",
+    "resumo": "Bruno informou promoção e uso do bônus para reforma da casa, com apoio da carteira no BTG."
+  }
+]

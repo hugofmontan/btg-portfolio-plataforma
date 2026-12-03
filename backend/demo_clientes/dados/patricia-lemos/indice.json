@@ -1,0 +1,23 @@
+[
+  {
+    "id": "2025-12-03-reuniao-de-suitability",
+    "tipo": "reuniao",
+    "data": "2025-12-03",
+    "titulo": "Reunião de suitability",
+    "resumo": "Patrícia pediu para ver sempre o pior cenário junto com o retorno esperado na suitability."
+  },
+  {
+    "id": "2026-07-22-ligacao",
+    "tipo": "decisao",
+    "data": "2026-07-22",
+    "titulo": "Ligação: compra de dólar",
+    "resumo": "Patrícia solicitou comprar dólar com recursos do CDI para proteger despesas da viagem da família aos EUA."
+  },
+  {
+    "id": "2026-10-27-evento-de-vida",
+    "tipo": "evento",
+    "data": "2026-10-27",
+    "titulo": "Evento de vida: temporada nos EUA confirmada",
+    "resumo": "Patrícia confirmou temporada da família nos EUA e necessidade de liquidez para despesas em dólar em até 18 meses"
+  }
+]

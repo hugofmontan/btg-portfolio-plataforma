@@ -1,0 +1,8 @@
+# pacotes das sprints 1 a 3 do Grupo 4, copiados em vendor/ (ver vendor/README.md)
+-e ../vendor/market-data-pipeline
+-e ../vendor/risk-return-module
+-e ../vendor/otimizador-carteira
+-e .[dev]
+# demo de clientes: assistente do banker (OpenAI) e leitura do backend/.env
+openai>=3.55
+python-dotenv>=1.2

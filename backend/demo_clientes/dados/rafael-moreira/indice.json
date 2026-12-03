@@ -1,0 +1,23 @@
+[
+  {
+    "id": "2025-10-06-reuniao-de-suitability",
+    "tipo": "reuniao",
+    "data": "2025-10-06",
+    "titulo": "Reunião de suitability",
+    "resumo": "Rafael informou que não precisa resgatar nos próximos 12 meses e quer entender cada alocação da carteira."
+  },
+  {
+    "id": "2026-03-18-ligacao",
+    "tipo": "decisao",
+    "data": "2026-03-18",
+    "titulo": "Ligação: concentrar no BTG ALPHA",
+    "resumo": "Rafael pediu concentrar boa parte da carteira no BTG ALPHA, reduzindo CDI e títulos de inflação."
+  },
+  {
+    "id": "2026-11-05-evento-de-vida",
+    "tipo": "evento",
+    "data": "2026-11-05",
+    "titulo": "Evento de vida: nova rodada da startup",
+    "resumo": "Rafael informou necessidade de liquidez de R$ 1,5 milhão em até 6 meses para aporte na startup."
+  }
+]

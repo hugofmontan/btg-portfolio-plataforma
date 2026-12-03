@@ -1,0 +1,88 @@
+{
+  "como explico ao cliente o alerta \"concentracao num so ativo\"": {
+    "resposta": "Eu explicaria como um alerta de governança de risco, não como crítica ao IMA-B5+ em si: a posição ficou grande demais em um único indexador/ativo de inflação longa.\n- Regra do grupo: acende alerta quando um ativo que não seja CDI passa de 40,0% da carteira.\n- Na carteira do Bruno, o IMA-B5+ está em 42,0%.\n- Isso conversa com o desvio de classe: inflação está em 60,0% da carteira, contra 30,0% no P3 mapeado na base, desvio de +30,0 p.p.\n- O racional histórico consta: em 30/06/2026 ele pediu alongar IPCA por acreditar em queda dos juros reais.\nMensagem para o cliente: “A tese pode fazer sentido, mas hoje ela virou uma aposta relevante em inflação longa; se os juros reais abrirem, a oscilação da carteira pode pesar mais do que num P3 típico.”",
+    "simulacoes": [],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "e se reduzirmos ima-b5+ para 20%, levando a diferenca para o cdi": {
+    "resposta": "Reduzir IMA-B5+ para 20% e levar a diferença para CDI derruba bastante a volatilidade histórica, com queda pequena no retorno histórico e melhora do Sharpe.\nNa janela 30/01/2015 a 10/11/2026, com CDI da janela de 9,67% a.a.: carteira atual 11,05% a.a., vol 7,54%, Sharpe 0,18; nova 10,91% a.a., vol 5,31%, Sharpe 0,23.\nDiferença da nova contra a atual: retorno -0,15 p.p., volatilidade -2,23 p.p., Sharpe +0,05.\nO perfil mais próximo por volatilidade passaria de P5 para P4; essa leitura compara só volatilidade, não retorno, classes, objetivos nem liquidez.\nClasses na nova: pós-fixado 47,00%, inflação 38,00%, renda variável 15,00%, moedas 0,00%, pré-fixado 0,00%, retorno absoluto 0,00%.\nAinda ficaria alguma folga na fronteira: mesmo risco com 11,80% a.a. (+0,89 p.p.) ou mesmo retorno com vol 4,26% (-1,05 p.p.).\nSugestão para discussão com o cliente; não é recomendação (Res. CVM 20/2021).",
+    "simulacoes": [
+      {
+        "pesos": {
+          "CDI": 0.47,
+          "IMA-B5": 0.05,
+          "IMA-B": 0.13,
+          "IMA-B5+": 0.2,
+          "IBOV": 0.05,
+          "S&P BRL": 0.05,
+          "BTG ALPHA": 0.05
+        },
+        "carteira_base": {
+          "retorno": 0.10906217270446342,
+          "volatilidade": 0.05309156788394247,
+          "sharpe": 0.2322103061801058,
+          "pesos": {
+            "CDI": 0.47,
+            "IMA-B5": 0.05,
+            "IMA-B": 0.13,
+            "IMA-B5+": 0.2,
+            "IBOV": 0.05,
+            "S&P BRL": 0.05,
+            "BTG ALPHA": 0.05
+          }
+        },
+        "perfil_proximo": {
+          "id": "P4",
+          "nome": "Perfil 4",
+          "vol_esperada": 0.055,
+          "target_cdi_mais": 0.03
+        },
+        "classes_da_carteira": {
+          "pos_fixado": 0.47,
+          "inflacao": 0.38,
+          "pre_fixado": 0.0,
+          "moedas": 0.0,
+          "retorno_absoluto": 0.0,
+          "renda_variavel": 0.15000000000000002
+        },
+        "comparacao_fronteira": {
+          "retorno_fronteira_mesmo_risco": 0.11799723344049803,
+          "ganho_retorno_mesmo_risco": 0.008935060736034617,
+          "vol_fronteira_mesmo_retorno": 0.0425916085703466,
+          "reducao_vol_mesmo_retorno": 0.010499959313595868
+        },
+        "diferenca": {
+          "retorno": -0.0014535672221512724,
+          "volatilidade": -0.022308392395921306,
+          "sharpe": 0.04942537625562646
+        }
+      }
+    ],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "anote que o cliente quer revisar a carteira em 3 meses": {
+    "resposta": "Nota proposta: \"Revisar carteira em 3 meses\".\nTexto: \"Cliente quer revisar a carteira em 3 meses.\"\nEla ainda não foi salva; aguarda sua confirmação no botão Salvar.",
+    "simulacoes": [],
+    "nota_proposta": {
+      "titulo": "Revisar carteira em 3 meses",
+      "texto": "Cliente quer revisar a carteira em 3 meses."
+    },
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  },
+  "resuma este cliente em 3 frases para eu abrir a reuniao": {
+    "resposta": "Bruno Okada, 41 anos, é cliente desde 10/02/2020, tem R$ 9.000.000 de patrimônio total e R$ 6.000.000 investidos no BTG; pela regra de suitability do grupo, está em P3, com horizonte de 10 anos.\n\nOs objetivos registrados são equilibrar segurança e crescimento, aposentar-se mais cedo e garantir a educação da filha; ele também quer entender a conta por trás de cada sugestão e tem necessidade de liquidez de R$ 800.000 para reforma da casa em 18 meses.\n\nA carteira atual tem retorno histórico de 11,05% a.a., volatilidade de 7,54% a.a. e Sharpe 0,18 na janela de 30/01/2015 a 10/11/2026, com CDI da janela de 9,67% a.a.; os principais pontos de atenção são risco mais próximo de P5 pela volatilidade, 42,0% em IMA-B5+ e desvio de classe contra o P3 mapeado: pós-fixado -30,0 p.p. e inflação +30,0 p.p.",
+    "simulacoes": [],
+    "nota_proposta": null,
+    "numeros_sem_fonte": [],
+    "origem": "openai",
+    "modelo": "gpt-5.5"
+  }
+}

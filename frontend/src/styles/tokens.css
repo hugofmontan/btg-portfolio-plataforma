@@ -1,0 +1,55 @@
+:root {
+  --btg-base: #05132a;
+  --btg-900: #001e61;
+  --btg-800: #0b2859;
+  --btg-700: #10408d;
+  --btg-600: #195ab4;
+  --btg-500: #2b74df;
+  --btg-400: #549cff;
+  --btg-300: #6baaff;
+  --btg-200: #a9c7e8;
+  --neutro-100: #e6e7ea;
+  --neutro-300: #b4b8bf;
+  --neutro-700: #233446;
+  --neutro-800: #323335;
+  --btg-50: #eef3f9;
+  --alerta: #c0392b;
+  --alerta-borda: #e8b8b3;
+  --alerta-texto: #8f251a;
+  --sucesso: #177564;
+  --sucesso-fundo: #eaf5f2;
+  --sucesso-borda: #a7d4c9;
+  --sucesso-texto: #125449;
+  --aviso: #b7862b;
+  --fundo: #f4f7fa;
+  --superficie: #ffffff;
+  --texto: #05132a;
+  --texto-suave: #4a5a6e;
+  --texto-secundario: #233446;
+  --texto-marca: #10408d;
+  --texto-sobre-escuro: #ffffff;
+  --fonte: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --raio: 10px;
+  --raio-sm: 6px;
+  --raio-modal: 14px;
+  --sombra: 0 1px 2px rgba(5, 19, 42, 0.06), 0 4px 12px rgba(5, 19, 42, 0.06);
+  /* protótipo de alta fidelidade (Figma, dez/2026): gaveta do assistente e botão flutuante */
+  --sombra-gaveta: -4px 0 24px rgba(5, 19, 42, 0.14), 0 4px 12px rgba(5, 19, 42, 0.08);
+  --sombra-fab: 0 2px 6px rgba(5, 19, 42, 0.12), 0 6px 20px rgba(0, 30, 97, 0.3);
+
+  /* header no azul BTG (ADR 0006): o logo oficial em branco sobre --btg-900 */
+  --topo-fundo: var(--btg-900);
+  --topo-texto-suave: rgba(255, 255, 255, 0.72);
+  --topo-divisor: rgba(255, 255, 255, 0.24);
+  --topo-hover: rgba(255, 255, 255, 0.07);
+
+  /* derivados usados pela interface */
+  --selecionado-fundo: #eef3f9;
+  --ia-fundo: #eef3f9;
+  --ia-borda: #a9c7e8;
+  --aviso-fundo: #fff6e5;
+  --aviso-borda: #e6d0a0;
+  --aviso-texto: #6b4e12;
+  --alerta-fundo: #fbeeed;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
+}

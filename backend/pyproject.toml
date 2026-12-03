@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "motor-monte-carlo"
+version = "0.1.0"
+description = "Motor de Simulação de Monte Carlo e base da plataforma — Inteli × BTG Pactual (Grupo 4)"
+requires-python = ">=3.11"
+# market_data_pipeline (Coletor da Sprint 1) e risk_return (módulo da Sprint 2) são
+# instalados pelo requirements.txt a partir do próprio repositório, em modo editável.
+dependencies = [
+  "pandas>=2.2.0",
+  "numpy>=1.26.0",
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.32.0",
+  "pydantic>=2.9.0",
+  "matplotlib>=3.8.0",
+  "openpyxl>=3.1.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3.0", "scipy>=1.11.0", "httpx>=0.27.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["montecarlo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]
